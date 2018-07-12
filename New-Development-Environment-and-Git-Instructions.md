@@ -2,7 +2,7 @@ Instructions for new Development Environment.
 
 Navigate to Binder:
 
-https://mybinder.org/v2/gh/NCBI-Hackathons/BadStomach/master?urlpath=lab
+https://mybinder.org/v2/gh/NCBI-Hackathons/PrIMP/master?urlpath=lab
 
 Setup Git:
 
@@ -11,7 +11,7 @@ Setup Git:
 
 Checkout working copy of code:
 
-`git clone https://github.com/NCBI-Hackathons/BadStomach.git`
+`git clone https://github.com/NCBI-Hackathons/PrIMP.git`
 
 Change into the tracked code directory:
 
