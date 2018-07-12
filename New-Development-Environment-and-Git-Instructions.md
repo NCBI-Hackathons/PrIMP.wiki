@@ -41,6 +41,12 @@ Push your changes. Enter your github username and password upon request.
 
 Ask Ken to merge the changes. 
 
+Request the latest version of the code from github:
+
+`git fetch`
+
+`git merge origin/master`
+
 Create a new branch as shown above.
 
 
