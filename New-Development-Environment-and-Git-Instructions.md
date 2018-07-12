@@ -2,7 +2,7 @@ Instructions for new Development Environment.
 
 Navigate to Binder:
 
-https://mybinder.org/v2/gh/NCBI-Hackathons/BadStomach/?urlpath=lab
+https://mybinder.org/v2/gh/NCBI-Hackathons/BadStomach/master?urlpath=lab
 
 Setup Git:
 
