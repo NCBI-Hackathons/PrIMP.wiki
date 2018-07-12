@@ -15,7 +15,7 @@ Checkout working copy of code:
 
 Change into the tracked code directory:
 
-`cd BadStomach/`
+`cd PrIMP/`
 
 Create Branch for your changes
 
