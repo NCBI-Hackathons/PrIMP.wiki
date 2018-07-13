@@ -4,11 +4,6 @@ Navigate to Binder:
 
 https://mybinder.org/v2/gh/NCBI-Hackathons/PrIMP/master?urlpath=lab
 
-Setup Git:
-
-`git config --global user.email "you@example.com"`
-`git config --global user.name "Your Name"`
-
 Checkout working copy of code:
 
 `git clone https://github.com/NCBI-Hackathons/PrIMP.git`
