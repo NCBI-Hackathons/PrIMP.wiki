@@ -1,1 +1,1 @@
-Welcome to the BadStomach wiki!
+Welcome to the PrIMP wiki!
