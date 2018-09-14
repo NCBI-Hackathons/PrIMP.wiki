@@ -14,13 +14,17 @@
 
     *Go into the Docker "Settings" then "Shared Drives" to allow the containers to read/write data on your computer.*
 
-3. The file docker-compose.yml has pre-configured settings appropriate for building and running on a personal machine. Run:
+3. Build the Dockerfile into an image:
+
+    `docker-compose build`
+
+4. The file docker-compose.yml has pre-configured settings appropriate for running a container on a personal machine:
 
     `docker-compose up`
 
-4. Launching using these docker-compose.yml settings will connect the folders `notebooks/` and `data/` in the container to the corresponding files in your host directory. You will also see a copy of all the files in the `work/` directory. This `work/` copy of everything exists to make sure there is a copy of everthing in the mybinder.org version of the code. 
+5. Launching using these docker-compose.yml settings will connect the folders `notebooks/` and `data/` in the container to the corresponding files in your host directory. You will also see a copy of all the files in the `work/` directory. This `work/` copy of everything exists to make sure there is a copy of everthing in the mybinder.org version of the code. 
 
-5. Because changes inside the docker are mirrored on your computer, use git on host machine (not inside the container) to commit and push changes. 
+6. Because changes inside the docker are mirrored on your computer, use git on host machine (not inside the container) to commit and push changes. 
 
 ## Option 2: Use MyBinder.org
 
